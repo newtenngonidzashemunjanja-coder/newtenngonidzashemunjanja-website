@@ -1,0 +1,82 @@
+      body{
+        background-color: white;
+        color: #333;
+      }
+
+      .Contact{
+        font-size: 20px;
+      }
+
+      header{
+        background-color: blue;
+        color: white;
+        padding: 40px;
+        font-size:50px;
+        text-align: center;
+        border-radius: 10px;
+      }
+
+      .Services{
+        margin-top: 50px;
+       padding: 40px 20px;
+       background: white;
+       font-size: 40px; 
+       border-radius: 10px;
+      }
+/*
+      .AboutProducts{
+        display: block;
+      }
+*/
+      .HomePage{
+        border-radius: 10px;
+         margin-top: 50px;
+      }
+
+      .AboutUs{
+        font-size: 20px;
+      }
+        
+
+      .Products{
+        font-size: 20px;
+      }
+
+      .Order{
+        margin-top: 50px;
+      }
+
+      .submit-button{
+        background-color: grey;
+        color: white;
+        border: none;
+        border-radius: 4px;
+        padding: 10px;
+        margin-left: 500px;
+        margin-top: 50px;
+        font-size: 25px;
+        transition: 0.5s;
+        text-decoration: none;
+        cursor: pointer;
+      }
+
+      .submit-button:hover{
+        color: white;
+        background-color: #1677FF;
+        box-shadow: 0 0 10px #1677FF;
+        transform: translateY(-5px);
+      }
+
+      .Phrase{
+        font-size: 25px;
+      }
+
+      .Theme{
+        font-size: 25px;
+      }
+
+      li{
+        margin-top: 10px;
+      }
+
+    
